@@ -302,6 +302,35 @@
             in_raw: 'النص كما جاء',
             in_rawHint: 'يُلغي الإصلاح فقط، ما دام النص لم يتغيّر بعده. «تراجع» في المحرر يفعل الشيء نفسه.',
             in_rawChanged: 'تغيّر النص منذ ذلك الحين؛ استخدم «تراجع» في المحرر.'
+        },
+        zh: {
+            in_tBoth: '已修复并在幻灯片视图中打开',
+            in_tSlides: '已在幻灯片视图中打开',
+            in_tRepaired: '导入时已修复',
+            in_bBoth: '已修复；这是一份幻灯片，已切换到幻灯片视图',
+            in_bSlides: '这是一份幻灯片，已切换到幻灯片视图',
+            in_bRepaired: '导入时文本已被修复',
+            in_sumRepaired: '进来的文本其 Markdown 被转义或被包在代码块里；Kelk 已把它还原成 Markdown。',
+            in_sumSlides: '进来的文本是一份幻灯片；Kelk 已切换到幻灯片视图。',
+            in_fEscapes: '已还原的转义符号：{0}',
+            in_cHeading: '{0} 个标题',
+            in_cList: '{0} 个列表项',
+            in_cRow: '{0} 行表格',
+            in_cComment: '{0} 条注释',
+            in_cTrail: '以 \\ 结尾的 {0} 行',
+            in_fFence: '已去掉包裹整段文字的代码块',
+            in_fLead: '已去掉幻灯片之前的文字：「{0}」',
+            in_fPlain: '粘贴的是 Markdown 源码本身，而不是剪贴板里它旁边的富文本',
+            in_fDeck: '幻灯片的标记：',
+            in_rKeys: '前言区键：{0}',
+            in_rComments: '{0} 条版式或图表注释',
+            in_rSlides: '{0} 张内容偏少的幻灯片',
+            in_back: '回到文档视图',
+            in_backExcel: '回到 Excel 视图',
+            in_backHint: '只切换视图；文字保持原样。',
+            in_raw: '原始文本',
+            in_rawHint: '只撤销修复（前提是此后文字未改动）。编辑器里的「撤销」作用相同。',
+            in_rawChanged: '文字此后已被修改；请用编辑器里的「撤销」。'
         }
     };
     /** the keys, each written in full: the repairs, the counts of escaped signs */

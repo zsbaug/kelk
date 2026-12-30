@@ -11,7 +11,7 @@
 (function (K) {
     'use strict';
 
-    const LANGS = { fa: 'rtl', en: 'ltr', ar: 'rtl' };     // the interface languages (Kelk.i18n) and their direction
+    const LANGS = { fa: 'rtl', en: 'ltr', ar: 'rtl', zh: 'ltr' };     // the interface languages (Kelk.i18n) and their direction
 
     /**
      * First visit: the language from the browser's locale. Any Persian entry in the user's language list
@@ -24,10 +24,11 @@
             .map(function (l) { return String(l).toLowerCase(); });
         if (langs.some(function (l) { return /^(fa|prs)\b/.test(l); })) return 'fa';
         if (langs.some(function (l) { return /^ar\b/.test(l); })) return 'ar';
+        if (langs.some(function (l) { return /^zh\b/.test(l); })) return 'zh';
         let tz = '';
         try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { /* none */ }
         if (/^Asia\/(Tehran|Kabul)$/.test(tz)) return 'fa';
-        return langs[0] ? 'en' : 'fa';
+        return 'zh';   // 中文版：默认简体中文界面
     }
 
     /** A stored JSON object ({} when there is none, or the storage is blocked or unreadable). */

@@ -1,3 +1,8 @@
+> **本仓库是 Kelk 的简体中文界面版本。**
+> 原项目：[mohsen-1984/kelk](https://github.com/mohsen-1984/kelk)（MIT License，版权归原作者）。
+> 改动仅限：新增 `zh` 语言包（界面词条 736 条）、把中文接入语言切换与排版方向、默认界面语言设为简体中文。
+> 除上述本地化外，功能代码未作改动。中文翻译由 [zsbaug](https://github.com/zsbaug) 提供。
+
 <div align="center">
 
 <img src="assets/logo.svg" width="88" height="88" alt="Kelk's logo: a reed-pen nib">

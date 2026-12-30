@@ -280,8 +280,8 @@
                 'document.edition': function () { return K.names.defaultEdition(); },
                 'fonts.wordBidi': function () { return K.settings.fontsFor('html').bidi; },
                 'fonts.wordLatin': function () { return K.settings.fontsFor('html').latin; },
-                'headerFooter.header': function () { return (K.config.samples[K.i18n.lang] || K.config.samples.fa).header; },
-                'headerFooter.footer': function () { return (K.config.samples[K.i18n.lang] || K.config.samples.fa).footer; },
+                'headerFooter.header': function () { return (K.config.samples[K.i18n.lang] || K.config.samples.en || K.config.samples.fa).header; },
+                'headerFooter.footer': function () { return (K.config.samples[K.i18n.lang] || K.config.samples.en || K.config.samples.fa).footer; },
                 'slides.footer': function () { const m = K.slides && K.slides.deckMeta ? K.slides.deckMeta() : {}; return m.footer != null ? String(m.footer) : (m.title || K.names.title() || ''); }
             };
             Object.keys(auto).forEach(function (path) {

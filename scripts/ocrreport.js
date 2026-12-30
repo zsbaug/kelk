@@ -82,6 +82,26 @@
             rep_ocrPagesBad: 'اكتب الصفحات بالشكل «1-3, 7»، من بين هذه: {0}',
             taskOcr: 'قراءة الصفحة {0} بالتعرّف الضوئي على الحروف (OCR): السطر {1} من {2}',
             imp_ocrStart: 'تهيئة التعرّف الضوئي على الحروف (OCR)…'
+        },
+        zh: {
+            pdf_ocrFailed: '字符识别（OCR）无法启动；扫描页已保留为图片。',
+            pdf_fontOcr: '有些 Kelk 不认识的字体无法可靠地按字形辨认；可以用 OCR 读取（第 {0} 页）。请用「用 OCR 读取」。',
+            pdf_toUnicodeDoubt: '文件给某个字体标注的部分字符与其字形不符（第 {0} 页）。文本以文件标注为准，请与 PDF 原件核对。',
+            pdf_ocrPageFailed: '部分页面无法用字符识别（OCR）读取，已保留为图片（第 {0} 页）。',
+            rep_colNotes: '说明',
+            rep_ocrHead: '用字符识别（OCR）读取的页面',
+            rep_ocr_noLines: '未找到文本行',
+            rep_ocr_lowConf: '置信度低：请把文本与页面核对',
+            rep_ocr_columns: '可能存在分栏：阅读顺序可能有误',
+            rep_ocr_failed: '未读取；已保留该页图片',
+            rep_ocr_turned: '页面的一部分像是横着印的；已保留其图片',
+            rep_ocrRead: '用 OCR 读取',
+            rep_ocrPages: '页码',
+            rep_ocrPagesPh: '例如 1-5, 8, 11-13',
+            rep_ocrHint: '读取页面图片中的文字，每页约 1–2 秒；点「取消」可停止。「撤销」（Ctrl+Z）可找回当前文字。',
+            rep_ocrPagesBad: '请按「1-3, 7」的格式填写页码，可选范围：{0}',
+            taskOcr: '正在用 OCR 读取第 {0} 页：第 {1} / {2} 行',
+            imp_ocrStart: '正在启动字符识别（OCR）…'
         }
     };
     const NOTES = { noLines: 'rep_ocr_noLines', lowConf: 'rep_ocr_lowConf', columns: 'rep_ocr_columns', failed: 'rep_ocr_failed', turned: 'rep_ocr_turned' };
